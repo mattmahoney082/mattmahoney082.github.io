@@ -1,0 +1,15 @@
+{
+  "name": "Wunderkammer",
+  "short_name": "Wunderkammer",
+  "description": "Notebooks, journals, books, artworks and keepsakes, from the files in Google Drive.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F0DC",
+  "theme_color": "#1C1C2E",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Labyrinthos",
+  "short_name": "Labyrinthos",
+  "description": "The dream house: a running design, rooms, ideas and proposals you approve.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3ECDF",
+  "theme_color": "#2F6B66",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
