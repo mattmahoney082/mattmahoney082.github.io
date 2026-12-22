@@ -1,17 +1,10 @@
-// Keeps Tabularium's own page and code so it opens without the internet.
-// Only this site's files are cached; Google sign-in and Drive always go to
-// the network, and the rooms keep their records in IndexedDB themselves.
-const CACHE = 'tabularium-v1';
+// The old Tabularium web app is retired. This worker clears its caches,
+// unregisters itself and sends any open page to the launchpad.
 self.addEventListener('install', () => self.skipWaiting());
-self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
-self.addEventListener('fetch', (e) => {
-  const req = e.request;
-  if (req.method !== 'GET') return;
-  const url = new URL(req.url);
-  if (url.origin !== location.origin || url.pathname.includes('/__fixtures')) return;
-  // Network first, so a new version arrives at once; the cache when offline.
-  e.respondWith(fetch(req).then((res) => {
-    if (res.ok && res.type === 'basic') { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
-    return res;
-  }).catch(() => caches.match(req).then((hit) => hit || (req.mode === 'navigate' ? caches.match('./') : Response.error()))));
+self.addEventListener('activate', (event) => {
+  event.waitUntil((async () => {
+    for (const key of await caches.keys()) await caches.delete(key);
+    await self.registration.unregister();
+    for (const client of await self.clients.matchAll({ type: 'window' })) client.navigate(new URL('../', self.registration.scope).href);
+  })());
 });
