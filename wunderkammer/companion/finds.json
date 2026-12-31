@@ -1,0 +1,307 @@
+[
+  {
+    "id": "autumn-fruit",
+    "name": "The Autumn Fruit",
+    "line": "A single red-gold fruit with one word written in its skin, which no one can read until a year has turned.",
+    "picture": "autumn-fruit.webp"
+  },
+  {
+    "id": "bone-flute",
+    "name": "Bone Flute",
+    "line": "A musical instrument crafted from the bones of the dead, played by skeletons.",
+    "picture": "bone-flute.webp"
+  },
+  {
+    "id": "book-of-matthias",
+    "name": "Book of Matthias",
+    "line": "One book with his name on the spine. Pages are missing, and some are in another hand.",
+    "picture": "book-of-matthias.webp"
+  },
+  {
+    "id": "breaths-lamp",
+    "name": "Breath's Lamp",
+    "line": "A small clay lamp that lights only when someone blows on it. It shows what is really there.",
+    "picture": "breaths-lamp.webp"
+  },
+  {
+    "id": "dark-curtain-thread",
+    "name": "Thread of the Dark Curtain",
+    "line": "A single thread can stitch a small rupture shut.",
+    "picture": "dark-curtain-thread.webp"
+  },
+  {
+    "id": "enchanted-paints",
+    "name": "Enchanted Paints",
+    "line": "A full palette of paints matched to the hues of the Colorwitches.",
+    "picture": "enchanted-paints.webp"
+  },
+  {
+    "id": "globe-with-keyhole",
+    "name": "Globe with a Keyhole",
+    "line": "A globe of the island world of Kidsvania, its continents drawn in a child's hand.",
+    "picture": "globe-with-keyhole.webp"
+  },
+  {
+    "id": "golden-harpoon",
+    "name": "The Golden Harpoon",
+    "line": "A golden weapon against Grand Demons, kept in a vault on Croc Isle.",
+    "picture": "golden-harpoon.webp"
+  },
+  {
+    "id": "great-seal",
+    "name": "The Great Seal of Fredonia",
+    "line": "For rebirth, transformation, and continuous becoming.",
+    "picture": "great-seal.webp"
+  },
+  {
+    "id": "haunted-tome-of-shadows",
+    "name": "Haunted Tome of Shadows",
+    "line": "An ancient, sentient book. It speaks in riddles.",
+    "picture": "haunted-tome-of-shadows.webp"
+  },
+  {
+    "id": "hitchhikers-guide",
+    "name": "Hitchhiker's Guide",
+    "picture": "hitchhikers-guide.webp"
+  },
+  {
+    "id": "kid-key",
+    "name": "The Kid Key",
+    "line": "It opens any lock. It turns only for those who come to a door the way a child comes, asking to be let in.",
+    "picture": "kid-key.webp"
+  },
+  {
+    "id": "kidball",
+    "name": "Kidball",
+    "line": "A special Kidsvanian ball that can roll, float, and spin. Everyone in Kidsvania loves Kidball!",
+    "picture": "kidball.webp"
+  },
+  {
+    "id": "kitsahira-thread",
+    "name": "Kitsahira's Thread",
+    "line": "A red thread, fine as a fox's whisker, that shines silver in the dark. It always finds the way back.",
+    "picture": "kitsahira-thread.webp"
+  },
+  {
+    "id": "labrys",
+    "name": "The Labrys",
+    "line": "The golden double axe of the old bull-cult: the hidden world, the unseen path, mystery.",
+    "picture": "labrys.webp"
+  },
+  {
+    "id": "lightning-bolt",
+    "name": "The Lightning Bolt of Maeus",
+    "line": "The bolt of living lightning in the bull-god's right hand.",
+    "picture": "lightning-bolt.webp"
+  },
+  {
+    "id": "magical-paintbrush",
+    "name": "The Magical Paintbrush",
+    "line": "A paintbrush imagined in a dream, glowing even in the Labyrinth of Nightmares.",
+    "picture": "magical-paintbrush.webp"
+  },
+  {
+    "id": "map-of-kidsvania",
+    "name": "Map of Kidsvania",
+    "line": "A map of an island that no other map admits exists.",
+    "picture": "map-of-kidsvania.webp"
+  },
+  {
+    "id": "phantom-lantern",
+    "name": "Phantom Lantern",
+    "line": "In steady hands it shows the way between dimensions.",
+    "picture": "phantom-lantern.webp"
+  },
+  {
+    "id": "salt-tipped-arrows",
+    "name": "Salt-Tipped Arrows",
+    "line": "Arrows tipped with salt by the Stickliti Flamekeepers.",
+    "picture": "salt-tipped-arrows.webp"
+  },
+  {
+    "id": "shark-taco",
+    "name": "Clem's Shark Taco",
+    "line": "Children ate them on the beaches avoiding their homework.",
+    "picture": "shark-taco.webp"
+  },
+  {
+    "id": "silver-ticket",
+    "name": "Silver Ticket",
+    "line": "A ticket to Kidsvania for the four o'clock train, as blue as the sky in winter and as gold as the sun.",
+    "picture": "silver-ticket.webp"
+  },
+  {
+    "id": "snake-sword",
+    "name": "Hue, the Haloed Snake-Sword",
+    "line": "A shadow snake Matthias painted in every colour until it grew a halo.",
+    "picture": "snake-sword.webp"
+  },
+  {
+    "id": "starseed",
+    "name": "Starseed",
+    "line": "It reminds us that even small things can grow into big places.",
+    "picture": "starseed.webp"
+  },
+  {
+    "id": "tree-fruit",
+    "name": "Fruit of the Tree of Imagination",
+    "line": "A big pink fruit shaped like a brain, fallen from the crystallized Tree of Imagination.",
+    "picture": "tree-fruit.webp"
+  },
+  {
+    "id": "werewolfs-collar",
+    "name": "Werewolf's Collar",
+    "line": "A magical collar issued by Werewolves University to control transformations.",
+    "picture": "werewolfs-collar.webp"
+  },
+  {
+    "id": "witchs-cauldron",
+    "name": "Witch's Cauldron",
+    "line": "A bubbling, enchanted pot used by witches to brew potions and create curses.",
+    "picture": "witchs-cauldron.webp"
+  },
+  {
+    "id": "feather-quill",
+    "name": "Feather Quill",
+    "line": "A painted feather with a gold nib.",
+    "picture": "feather-quill.webp"
+  },
+  {
+    "id": "glass-inkwell",
+    "name": "Glass Inkwell",
+    "line": "Blue ink, corked, and still full.",
+    "picture": "glass-inkwell.webp"
+  },
+  {
+    "id": "sealed-letter",
+    "name": "Sealed Letter",
+    "line": "Red wax on the flap, unbroken.",
+    "picture": "sealed-letter.webp"
+  },
+  {
+    "id": "reading-lamp",
+    "name": "Reading Lamp",
+    "line": "A small oil lamp, already lit.",
+    "picture": "reading-lamp.webp"
+  },
+  {
+    "id": "hourglass",
+    "name": "Hourglass",
+    "line": "Turn it over and it begins again.",
+    "picture": "hourglass.webp"
+  },
+  {
+    "id": "brass-compass",
+    "name": "Brass Compass",
+    "line": "Eight points, and no letters on any of them.",
+    "picture": "brass-compass.webp"
+  },
+  {
+    "id": "spyglass",
+    "name": "Spyglass",
+    "line": "Folds down small enough for a pocket.",
+    "picture": "spyglass.webp"
+  },
+  {
+    "id": "magnifying-glass",
+    "name": "Magnifying Glass",
+    "line": "For looking at one thing at a time.",
+    "picture": "magnifying-glass.webp"
+  },
+  {
+    "id": "pocket-watch",
+    "name": "Pocket Watch",
+    "line": "It has one hand and no numbers.",
+    "picture": "pocket-watch.webp"
+  },
+  {
+    "id": "music-box",
+    "name": "Music Box",
+    "line": "Wind the red handle.",
+    "picture": "music-box.webp"
+  },
+  {
+    "id": "hand-bell",
+    "name": "Hand Bell",
+    "line": "One ring is enough.",
+    "picture": "hand-bell.webp"
+  },
+  {
+    "id": "tasseled-bookmark",
+    "name": "Tasseled Bookmark",
+    "line": "It keeps the place.",
+    "picture": "tasseled-bookmark.webp"
+  },
+  {
+    "id": "nautilus-shell",
+    "name": "Nautilus Shell",
+    "line": "A spiral that grew one room at a time.",
+    "picture": "nautilus-shell.webp"
+  },
+  {
+    "id": "amethyst-cluster",
+    "name": "Amethyst Cluster",
+    "line": "Purple quartz, still on its stone.",
+    "picture": "amethyst-cluster.webp"
+  },
+  {
+    "id": "pressed-fern",
+    "name": "Pressed Fern",
+    "line": "A single frond, flattened and framed.",
+    "picture": "pressed-fern.webp"
+  },
+  {
+    "id": "blue-morpho",
+    "name": "Blue Morpho",
+    "line": "The blue is made by the shape of the wing, not by a pigment.",
+    "picture": "blue-morpho.webp"
+  },
+  {
+    "id": "peacock-feather",
+    "name": "Peacock Feather",
+    "line": "One eye, wide open.",
+    "picture": "peacock-feather.webp"
+  },
+  {
+    "id": "red-coral",
+    "name": "Red Coral",
+    "line": "It looks like a tree and was built by animals.",
+    "picture": "red-coral.webp"
+  },
+  {
+    "id": "wooden-fox",
+    "name": "Wooden Fox",
+    "line": "Carved with its eyes closed.",
+    "picture": "wooden-fox.webp"
+  },
+  {
+    "id": "bird-whistle",
+    "name": "Bird Whistle",
+    "line": "Painted clay. Blow into the tail.",
+    "picture": "bird-whistle.webp"
+  },
+  {
+    "id": "stained-glass-star",
+    "name": "Stained Glass Star",
+    "line": "Hang it where the light comes in.",
+    "picture": "stained-glass-star.webp"
+  },
+  {
+    "id": "ring-of-keys",
+    "name": "Ring of Keys",
+    "line": "Three keys. None of them is labelled.",
+    "picture": "ring-of-keys.webp"
+  },
+  {
+    "id": "sun-card",
+    "name": "Sun Card",
+    "line": "A single card, with only the sun on it.",
+    "picture": "sun-card.webp"
+  },
+  {
+    "id": "potted-moonflower",
+    "name": "Potted Moonflower",
+    "line": "It opens in the evening.",
+    "picture": "potted-moonflower.webp"
+  }
+]

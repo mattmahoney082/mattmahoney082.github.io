@@ -1,0 +1,56 @@
+{
+  "cell": [
+    192,
+    208
+  ],
+  "columns": 8,
+  "anchor": "bottom",
+  "hold": [
+    0.72,
+    0.42
+  ],
+  "states": {
+    "idle": {
+      "row": 0,
+      "frames": 7,
+      "fps": 5,
+      "loop": true
+    },
+    "run": {
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": true
+    },
+    "wave": {
+      "row": 2,
+      "frames": 4,
+      "fps": 5,
+      "loop": true
+    },
+    "delight": {
+      "row": 3,
+      "frames": 5,
+      "fps": 7,
+      "loop": true
+    },
+    "read": {
+      "row": 4,
+      "frames": 6,
+      "fps": 4,
+      "loop": true
+    },
+    "write": {
+      "row": 5,
+      "frames": 6,
+      "fps": 6,
+      "loop": true
+    },
+    "listen": {
+      "row": 6,
+      "frames": 6,
+      "fps": 4,
+      "loop": true
+    }
+  }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="round" stroke-linejoin="round">
+<path d="M80.45 50L92 50" fill="none" stroke="#1A2744" stroke-width="9.0"/>
+<path d="M71.53 71.53L79.7 79.7" fill="none" stroke="#1A2744" stroke-width="9.0"/>
+<path d="M50 80.45L50 92" fill="none" stroke="#1A2744" stroke-width="9.0"/>
+<path d="M28.47 71.53L20.3 79.7" fill="none" stroke="#1A2744" stroke-width="9.0"/>
+<path d="M19.55 50L8 50" fill="none" stroke="#1A2744" stroke-width="9.0"/>
+<path d="M28.47 28.47L20.3 20.3" fill="none" stroke="#1A2744" stroke-width="9.0"/>
+<path d="M50 19.55L50 8" fill="none" stroke="#1A2744" stroke-width="9.0"/>
+<path d="M71.53 28.47L79.7 20.3" fill="none" stroke="#1A2744" stroke-width="9.0"/>
+<path d="M80.45 50L92 50" fill="none" stroke="#FFC83D" stroke-width="4.0"/>
+<path d="M71.53 71.53L79.7 79.7" fill="none" stroke="#FFC83D" stroke-width="4.0"/>
+<path d="M50 80.45L50 92" fill="none" stroke="#FFC83D" stroke-width="4.0"/>
+<path d="M28.47 71.53L20.3 79.7" fill="none" stroke="#FFC83D" stroke-width="4.0"/>
+<path d="M19.55 50L8 50" fill="none" stroke="#FFC83D" stroke-width="4.0"/>
+<path d="M28.47 28.47L20.3 20.3" fill="none" stroke="#FFC83D" stroke-width="4.0"/>
+<path d="M50 19.55L50 8" fill="none" stroke="#FFC83D" stroke-width="4.0"/>
+<path d="M71.53 28.47L79.7 20.3" fill="none" stroke="#FFC83D" stroke-width="4.0"/>
+<path d="M71 50C71 61.6 61.6 71 50 71C38.4 71 29 61.6 29 50C29 38.4 38.4 29 50 29C61.6 29 71 38.4 71 50Z" fill="#FFC83D" stroke="#1A2744" stroke-width="4.0"/>
+</svg>
