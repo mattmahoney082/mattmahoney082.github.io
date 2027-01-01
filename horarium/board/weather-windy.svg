@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="round" stroke-linejoin="round">
-<path d="M10 40L56 40C65 40 71 34 71 25C71 16 62 10.75 54.5 11.5C50 12.25 47 16 47.75 21.25" fill="none" stroke="#1A2744" stroke-width="10.0"/>
-<path d="M18 54L72 54C81 54 87 60 87 69C87 78 78 83.25 70.5 82.5C66 81.75 63 78 63.75 72.75" fill="none" stroke="#1A2744" stroke-width="10.0"/>
-<path d="M10 68L40 68C47.2 68 52 72.8 52 80C52 87.2 44.8 91.4 38.8 90.8C35.2 90.2 32.8 87.2 33.4 83" fill="none" stroke="#1A2744" stroke-width="10.0"/>
-<path d="M10 40L56 40C65 40 71 34 71 25C71 16 62 10.75 54.5 11.5C50 12.25 47 16 47.75 21.25" fill="none" stroke="#5BA7E0" stroke-width="4.5"/>
-<path d="M18 54L72 54C81 54 87 60 87 69C87 78 78 83.25 70.5 82.5C66 81.75 63 78 63.75 72.75" fill="none" stroke="#5BA7E0" stroke-width="4.5"/>
-<path d="M10 68L40 68C47.2 68 52 72.8 52 80C52 87.2 44.8 91.4 38.8 90.8C35.2 90.2 32.8 87.2 33.4 83" fill="none" stroke="#5BA7E0" stroke-width="4.5"/>
-</svg>
